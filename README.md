@@ -16,7 +16,7 @@
 
   <!-- Title & Subtle Header Links -->
   <h1>Kesaru Hasun Dhanasinghe</h1>
-  <p><b>Product, Automation &amp; Security @ <a href="https://sobersided.com">Sobersided</a> · Startup Co-Founder @ Tekkeys</b></p>
+  <p><b>Product, Automation &amp; Security @ <a href="https://sobersided.com">Sobersided</a> · Co-Founder @ Tekkeys · COL-CEMCA SL Rep</b></p>
   <p><i>Designing secure cloud deployments &amp; agentic workflows | Aspiring Computational Neuroscientist</i></p>
 
   <!-- Phase 4: Social Links (Subtle & Sleek) -->
@@ -49,10 +49,12 @@
 ### 🚀 About Me
 
 - 🤖 **Startup Co-Founder @ Tekkeys**: Building autonomous AI agentic systems (**Google for Startups Cloud Program** & **Anthropic Claude Partner Network**).
+- 🌍 **AI Governance (COL-CEMCA)**: Sri Lanka Country Representative for the Commonwealth Student Community for AI Governance — co-hosted Sri Lanka's first student AI Governance Forum at SLIIT Malabe (Dec 2026).
 - 🐾 **Maintainer @ OpenClaw**: Managing the autonomous software agent framework.
 - 🎓 **Education**: BSc (Hons) in Information Technology, AI &amp; Data Science Specialization @ **SLIIT Kandy**.
 - 🛠️ **Voice Prompting & Vibe Coding**: Architecting software applications via voice-driven workflows and speech-to-text integration (**Spokenly** + **Obsidian**).
 - 🔒 **Cloud Security & Admin**: Managing performance, security, and DNS for [sobersided.com](https://sobersided.com) via Cloudflare Workers & Vercel.
+- 🌐 **Official Bio & FAQ**: [www.kesaru.me/about](https://www.kesaru.me/about) · [Ventures](https://www.kesaru.me/ventures) · [Essays](https://www.kesaru.me/chronicles)
 
 ---
 
@@ -72,10 +74,12 @@ Alongside building AI systems, I write candid essays on navigating overthinking,
 
 | Project | Stack | Description |
 |---|---|---|
-| 🗂️ [**Obsidian-MOC-Automation**](https://github.com/kesaruhasun/Obsidian-MOC-Automation) | Python | Automates Maps of Content (MOCs) for Obsidian vault knowledge graphs |
 | 🎓 [**mcp-sliit-courseweb**](https://github.com/kesaruhasun/mcp-sliit-courseweb) | TypeScript, MCP | Model Context Protocol server connecting AI agents to SLIIT Courseweb / Moodle |
+| ⚙️ [**kautomata-architecture**](https://github.com/kesaruhasun/kautomata-architecture) | Architecture | Self-hosted 1 GB RAM messaging & Markdown-memory agent gateway blueprint |
+| 📚 [**awesome-antigravity-skills-mcp-guide**](https://github.com/kesaruhasun/awesome-antigravity-skills-mcp-guide) | Guide | Curated Agent Skills, MCP servers & student cloud infrastructure handbook |
+| 🗂️ [**Obsidian-MOC-Automation**](https://github.com/kesaruhasun/Obsidian-MOC-Automation) | Python | Automates Maps of Content (MOCs) for Obsidian vault knowledge graphs |
 | 🧪 [**LabFlow-Public**](https://github.com/kesaruhasun/LabFlow-Public) | Python | Open-source release of LabFlow AI automation suite |
-| 🌐 [**kesaru.me**](https://www.kesaru.me) | Next.js 15, Notion API | Personal digital garden and portfolio driven by Notion headless CMS |
+| 🌐 [**kesaru.me**](https://www.kesaru.me) | Next.js 15, Notion API | Personal digital garden, essays & portfolio ([About](https://www.kesaru.me/about)) |
 
 ---
 
